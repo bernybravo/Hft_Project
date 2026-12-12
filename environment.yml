@@ -5,5 +5,4 @@ channels:
   - https://repo.anaconda.com/pkgs/r
 dependencies:
   - python=3.12
-  - websockets
-prefix: /opt/anaconda3/envs/hft_project
+  - websockets=17.3
